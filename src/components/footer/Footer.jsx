@@ -1,5 +1,6 @@
 import React from "react";
 import "./footer.css";
+import { BiLogoLinkedin, BiLogoGithub } from "react-icons/bi";
 import { useLanguage } from "../../context/LanguageContext";
 
 const Footer = () => {
@@ -16,11 +17,11 @@ const Footer = () => {
                 </ul>
 
                 <div className="footer__social">
-                    <a href="https://www.linkedin.com/in/jsousa11/" className="home__social-icon" target="_blank" rel="noreferrer">
-                        <i className="uil uil-linkedin-alt"></i>
+                    <a href="https://www.linkedin.com/in/jsousa11/" className="home__social-icon" target="_blank" rel="noreferrer" aria-label="LinkedIn">
+                        <BiLogoLinkedin aria-hidden="true" />
                     </a>
-                    <a href="https://github.com/jsousa11" className="home__social-icon" target="_blank" rel="noreferrer">
-                        <i className="uil uil-github-alt"></i>
+                    <a href="https://github.com/jsousa11" className="home__social-icon" target="_blank" rel="noreferrer" aria-label="GitHub">
+                        <BiLogoGithub aria-hidden="true" />
                     </a>
                 </div>
             </div>

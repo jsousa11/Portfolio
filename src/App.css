@@ -112,6 +112,18 @@ img {
   height: auto;
 }
 
+/* Icons are inline SVGs (react-icons); an <i> around one only sets its size and colour */
+i {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-style: normal;
+}
+
+svg {
+  flex-shrink: 0;
+}
+
 /*============= REUSABLE CSS CLASSES =============*/
 
 .section {

@@ -1,4 +1,5 @@
 .scrollup {
+    display: flex;
     position: fixed;
     bottom: -20%;
     right: 2.5rem;

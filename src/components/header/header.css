@@ -16,9 +16,13 @@
 }
 
 .nav__logo,
-.nav__toggle {
+.nav__toggle,
+.nav__close {
     color: var(--title-color);
     font-weight: var(--font-medium);
+    background: none;
+    padding: 0;
+    line-height: 0;
 }
 
 .nav__list {

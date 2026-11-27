@@ -1,5 +1,6 @@
 import React, { useState, useEffect } from "react";
 import "./header.css";
+import { BiHomeAlt, BiUser, BiCodeAlt, BiFile, BiImageAlt, BiMessageSquareDetail, BiX, BiGridAlt } from "react-icons/bi";
 import { useLanguage } from "../../context/LanguageContext";
 
 const Header = () => {
@@ -57,54 +58,56 @@ const Header = () => {
                     <ul className="nav__list grid">
                         <li className="nav__item">
                             <a href="#home" onClick={() => setActiveNav("#home")} className={activeNav === "#home" ? "nav__link active-link" : "nav__link"}>
-                                <i className="uil uil-estate nav__icon"></i>
+                                <i className="nav__icon" aria-hidden="true"><BiHomeAlt /></i>
                                 {t.nav.home}
                             </a>
                         </li>
                         <li className="nav__item">
                             <a href="#about" onClick={() => setActiveNav("#about")} className={activeNav === "#about" ? "nav__link active-link" : "nav__link"}>
-                                <i className="uil uil-user nav__icon"></i>
+                                <i className="nav__icon" aria-hidden="true"><BiUser /></i>
                                 {t.nav.about}
                             </a>
                         </li>
                         <li className="nav__item">
                             <a href="#skills" onClick={() => setActiveNav("#skills")} className={activeNav === "#skills" ? "nav__link active-link" : "nav__link"}>
-                                <i className="uil uil-file-alt nav__icon"></i>
+                                <i className="nav__icon" aria-hidden="true"><BiCodeAlt /></i>
                                 {t.nav.skills}
                             </a>
                         </li>
                         <li className="nav__item">
                             <a href="#qualification" onClick={() => setActiveNav("#qualification")} className={activeNav === "#qualification" ? "nav__link active-link" : "nav__link"}>
-                                <i className="uil uil-file-alt nav__icon"></i>
+                                <i className="nav__icon" aria-hidden="true"><BiFile /></i>
                                 {t.nav.qualification}
                             </a>
                         </li>
                         <li className="nav__item">
                             <a href="#projects" onClick={() => setActiveNav("#projects")} className={activeNav === "#projects" ? "nav__link active-link" : "nav__link"}>
-                                <i className="uil uil-scenery nav__icon"></i>
+                                <i className="nav__icon" aria-hidden="true"><BiImageAlt /></i>
                                 {t.nav.projects}
                             </a>
                         </li>
                         <li className="nav__item">
                             <a href="#contact" onClick={() => setActiveNav("#contact")} className={activeNav === "#contact" ? "nav__link active-link" : "nav__link"}>
-                                <i className="uil uil-message nav__icon"></i>
+                                <i className="nav__icon" aria-hidden="true"><BiMessageSquareDetail /></i>
                                 {t.nav.contact}
                             </a>
                         </li>
                     </ul>
-                    <i className="uil uil-times nav__close" onClick={() => showMenu(!Toggle)}></i>
+                    <button type="button" className="nav__close" onClick={() => showMenu(false)} aria-label={t.a11y.closeMenu}>
+                        <BiX aria-hidden="true" />
+                    </button>
                 </div>
 
                 <div className="nav__actions">
-                    <button className="lang__toggle" onClick={toggleLanguage} aria-label="Toggle language">
+                    <button className="lang__toggle" onClick={toggleLanguage} aria-label={t.a11y.toggleLanguage}>
                         <span className={language === 'en' ? 'lang__option lang__active' : 'lang__option'}>EN</span>
                         <span className="lang__divider">|</span>
                         <span className={language === 'pt' ? 'lang__option lang__active' : 'lang__option'}>PT</span>
                     </button>
 
-                    <div className="nav__toggle" onClick={() => showMenu(!Toggle)}>
-                        <i className="uil uil-apps"></i>
-                    </div>
+                    <button type="button" className="nav__toggle" onClick={() => showMenu(!Toggle)} aria-label={t.a11y.openMenu} aria-expanded={Toggle}>
+                        <BiGridAlt aria-hidden="true" />
+                    </button>
                 </div>
             </nav>
         </header>

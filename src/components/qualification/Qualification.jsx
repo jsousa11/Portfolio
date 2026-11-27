@@ -1,5 +1,6 @@
 import React from "react";
 import "./qualification.css";
+import { BiCalendar, BiSolidGraduation, BiBriefcaseAlt } from "react-icons/bi";
 import { useLanguage } from "../../context/LanguageContext";
 
 const QualItem = ({ title, sub, desc, date, last, delay = 0 }) => (
@@ -10,7 +11,7 @@ const QualItem = ({ title, sub, desc, date, last, delay = 0 }) => (
             {sub  && <span className="qual__subtitle">{sub}</span>}
             {desc && <span className="qual__desc">{desc}</span>}
             <div className="qual__date">
-                <i className="uil uil-calendar-alt"></i> {date}
+                <BiCalendar aria-hidden="true" /> {date}
             </div>
         </div>
     </div>
@@ -28,7 +29,7 @@ const Qualification = () => {
                 {/* ===== EDUCATION ===== */}
                 <div className="qual__column">
                     <h3 className="qual__heading" data-reveal>
-                        <i className="uil uil-graduation-cap"></i>
+                        <i aria-hidden="true"><BiSolidGraduation /></i>
                         {t.qualification.educationTab}
                     </h3>
                     <div className="qual__list">
@@ -42,7 +43,7 @@ const Qualification = () => {
                 {/* ===== EXPERIENCE ===== */}
                 <div className="qual__column">
                     <h3 className="qual__heading" data-reveal>
-                        <i className="uil uil-briefcase-alt"></i>
+                        <i aria-hidden="true"><BiBriefcaseAlt /></i>
                         {t.qualification.experienceTab}
                     </h3>
                     <div className="qual__list">

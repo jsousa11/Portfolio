@@ -1,4 +1,5 @@
 import React from "react";
+import { BiDownArrowAlt } from "react-icons/bi";
 import { useLanguage } from "../../context/LanguageContext";
 
 const ScrollDown = () => {
@@ -42,7 +43,7 @@ const ScrollDown = () => {
                 ></path>
             </svg>
             <span className="home__scroll-name">{t.home.scrollDown}</span>
-            <i className="uil uil-arrow-down home__scroll-arrow"></i>
+            <BiDownArrowAlt className="home__scroll-arrow" aria-hidden="true" />
             </a>
         </div>
     )

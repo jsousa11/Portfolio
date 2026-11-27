@@ -103,6 +103,12 @@ const translations = {
             skills: 'Skills',
             portfolio: 'Portfolio',
         },
+        a11y: {
+            openMenu: 'Open menu',
+            closeMenu: 'Close menu',
+            backToTop: 'Back to top',
+            toggleLanguage: 'Switch language',
+        },
     },
     pt: {
         nav: {
@@ -205,6 +211,12 @@ const translations = {
             about: 'Sobre',
             skills: 'Competências',
             portfolio: 'Portfólio',
+        },
+        a11y: {
+            openMenu: 'Abrir menu',
+            closeMenu: 'Fechar menu',
+            backToTop: 'Voltar ao topo',
+            toggleLanguage: 'Mudar de língua',
         },
     },
 };
