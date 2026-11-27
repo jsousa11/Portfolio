@@ -24,7 +24,8 @@ const translations = {
             box2Sub: "I've tried a bit of everything during my degree, but backend is where I feel at home: APIs, data, and the logic that keeps an app running behind the scenes.",
             box3Title: 'Soft Skills',
             box3Sub: "Three years on the marketing team of my student association taught me how to work with other people, handle deadlines and get things done.",
-            downloadCV: 'Download CV',
+            cvEnglish: 'CV in English',
+            cvPortuguese: 'CV in Portuguese',
         },
         skills: {
             title: 'Skills',
@@ -126,7 +127,8 @@ const translations = {
             box2Sub: 'No curso mexi um bocado em tudo, mas é no backend que me sinto em casa: APIs, dados e a lógica que põe uma aplicação a funcionar por trás.',
             box3Title: 'Soft Skills',
             box3Sub: 'Três anos na equipa de marketing da associação de estudantes ensinaram-me a trabalhar com outras pessoas, a cumprir prazos e a pôr as coisas a andar.',
-            downloadCV: 'Download do meu CV',
+            cvEnglish: 'CV em inglês',
+            cvPortuguese: 'CV em português',
         },
         skills: {
             title: 'Competências',
