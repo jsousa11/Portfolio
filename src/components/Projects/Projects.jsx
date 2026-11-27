@@ -4,6 +4,10 @@ import casa1 from "../../assets/projects/casa-1.jpg";
 import casa2 from "../../assets/projects/casa-2.jpg";
 import casa3 from "../../assets/projects/casa-3.jpg";
 import casa4 from "../../assets/projects/casa-4.jpg";
+import casaAdmin1 from "../../assets/projects/casa-admin-1.jpg";
+import casaAdmin2 from "../../assets/projects/casa-admin-2.jpg";
+import casaAdmin3 from "../../assets/projects/casa-admin-3.jpg";
+import casaAdmin4 from "../../assets/projects/casa-admin-4.jpg";
 import avenida1 from "../../assets/projects/avenida-1.jpg";
 import avenida2 from "../../assets/projects/avenida-2.jpg";
 import avenida3 from "../../assets/projects/avenida-3.jpg";
@@ -17,7 +21,7 @@ import timewise2 from "../../assets/projects/timewise-2.jpg";
 import dinendash1 from "../../assets/projects/dinendash-1.jpg";
 import dinendash2 from "../../assets/projects/dinendash-2.jpg";
 import dinendash3 from "../../assets/projects/dinendash-3.jpg";
-import { FaReact, FaJava, FaJs, FaPython, FaCss3Alt, FaGithub, FaExternalLinkAlt, FaImages, FaChevronLeft, FaChevronRight, FaTimes, FaCalendarAlt, FaBell } from 'react-icons/fa';
+import { FaReact, FaJava, FaJs, FaPython, FaCss3Alt, FaGithub, FaExternalLinkAlt, FaImages, FaChevronLeft, FaChevronRight, FaTimes, FaCalendarAlt, FaBell, FaMobileAlt } from 'react-icons/fa';
 import { SiSpringboot, SiMysql, SiMongodb, SiRabbitmq, SiHtml5, SiDocker, SiKubernetes, SiVite, SiStripe, SiNetlify, SiLeaflet } from 'react-icons/si';
 import { useLanguage } from '../../context/LanguageContext';
 
@@ -28,6 +32,14 @@ const projects = [
         tags: ["React", "Vite", "Netlify Functions", "Netlify Blobs", "Stripe", "iCal", "Web Push", "Leaflet"],
         live: "https://casadapontanegra.com",
         images: [casa1, casa2, casa3, casa4]
+    },
+    {
+        // Screenshots taken from the site's demo mode, with made-up bookings
+        title: "Casa da Ponta Negra Admin",
+        titleKey: "casaAdminTitle",
+        descKey: "casaAdminDesc",
+        tags: ["React", "PWA", "Web Push", "Netlify Functions", "Netlify Blobs"],
+        images: [casaAdmin1, casaAdmin2, casaAdmin3, casaAdmin4]
     },
     {
         title: "Residências Avenida",
@@ -80,6 +92,7 @@ const techIcons = {
     "Netlify Blobs": <SiNetlify />,
     iCal: <FaCalendarAlt />,
     "Web Push": <FaBell />,
+    PWA: <FaMobileAlt />,
     Leaflet: <SiLeaflet />
 };
 
@@ -140,6 +153,9 @@ const Projects = () => {
     const { t } = useLanguage();
     const [open, setOpen] = useState(null); // { project, start }
     const close = useCallback(() => setOpen(null), []);
+    // Some project names change with the language
+    const nameOf = project => (project.titleKey && t.projects[project.titleKey]) || project.title;
+    const openGallery = project => setOpen({ project: { ...project, title: nameOf(project) }, start: 0 });
 
     return (
         <section className="projects section" id="projects">
@@ -151,19 +167,19 @@ const Projects = () => {
                         <div className="project__image-wrapper">
                             <img
                                 src={project.images[0]}
-                                alt={project.title}
+                                alt={nameOf(project)}
                                 className="project__image"
                                 loading="lazy"
                             />
                             {project.images.length > 1 && (
                                 <span className="project__count"><FaImages /> {project.images.length}</span>
                             )}
-                            <div className="project__overlay" onClick={() => setOpen({ project, start: 0 })}>
+                            <div className="project__overlay" onClick={() => openGallery(project)}>
                                 <div className="project__overlay-links">
                                     <button
                                         type="button"
                                         className="project__overlay-btn"
-                                        onClick={e => { e.stopPropagation(); setOpen({ project, start: 0 }); }}
+                                        onClick={e => { e.stopPropagation(); openGallery(project); }}
                                     >
                                         <FaImages />
                                         <span>{t.projects.galleryBtn}</span>
@@ -185,7 +201,7 @@ const Projects = () => {
                         </div>
 
                         <div className="project__info">
-                            <h3 className="project__title">{project.title}</h3>
+                            <h3 className="project__title">{nameOf(project)}</h3>
                             <p className="project__description">{t.projects[project.descKey]}</p>
 
                             <div className="project__tags">
