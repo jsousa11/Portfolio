@@ -14,13 +14,10 @@ import avenida3 from "../../assets/projects/avenida-3.jpg";
 import avenida4 from "../../assets/projects/avenida-4.jpg";
 import easyfarming1 from "../../assets/projects/easyfarming-1.png";
 import easyfarming2 from "../../assets/projects/easyfarming-2.jpg";
-import easyfarming3 from "../../assets/projects/easyfarming-3.jpg";
 import easyfarming4 from "../../assets/projects/easyfarming-4.jpg";
 import timewise1 from "../../assets/projects/timewise-1.png";
-import timewise2 from "../../assets/projects/timewise-2.jpg";
 import dinendash1 from "../../assets/projects/dinendash-1.jpg";
 import dinendash2 from "../../assets/projects/dinendash-2.jpg";
-import dinendash3 from "../../assets/projects/dinendash-3.jpg";
 import { FaReact, FaJava, FaJs, FaPython, FaCss3Alt, FaGithub, FaExternalLinkAlt, FaImages, FaChevronLeft, FaChevronRight, FaTimes, FaCalendarAlt, FaBell, FaMobileAlt } from 'react-icons/fa';
 import { SiSpringboot, SiMysql, SiMongodb, SiRabbitmq, SiHtml5, SiDocker, SiKubernetes, SiVite, SiStripe, SiNetlify, SiLeaflet } from 'react-icons/si';
 import { useLanguage } from '../../context/LanguageContext';
@@ -54,21 +51,22 @@ const projects = [
         descKey: "easyFarmingDesc",
         tags: ["CSS", "HTML", "MySQL", "Java", "Spring Boot", "RabbitMQ"],
         source: "https://github.com/jsousa11/IES_Project",
-        images: [easyfarming1, easyfarming2, easyfarming3, easyfarming4]
+        // The dashboard first: it shows more of the app than the landing page
+        images: [easyfarming2, easyfarming1, easyfarming4]
     },
     {
         title: "TimeWise",
         descKey: "timeWiseDesc",
         tags: ["React", "JavaScript", "CSS", "Python", "MongoDB", "RabbitMQ"],
         source: "https://github.com/TimeWise-PI",
-        images: [timewise1, timewise2]
+        images: [timewise1]
     },
     {
         title: "DinenDash",
         descKey: "dinenDashDesc",
         tags: ["React", "Python", "Docker", "Kubernetes", "MongoDB", "RabbitMQ"],
         source: "https://github.com/jsousa11/DinenDash-EGS",
-        images: [dinendash1, dinendash2, dinendash3]
+        images: [dinendash1, dinendash2]
     }
 ];
 
