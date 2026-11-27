@@ -20,6 +20,32 @@ const Header = () => {
     const[Toggle, showMenu] = useState(false);
     const [activeNav, setActiveNav] = useState("#home");
 
+    /*========== Highlight the section in view ==========*/
+    useEffect(() => {
+        const ids = ["home", "about", "skills", "qualification", "projects", "contact"];
+        const onScroll = () => {
+            // The last section whose top has passed a line a third of the way down the screen.
+            const line = window.innerHeight / 3;
+            let current = ids[0];
+            for (const id of ids) {
+                const el = document.getElementById(id);
+                if (el && el.getBoundingClientRect().top <= line) current = id;
+            }
+            // At the very bottom the last section may be too short to reach the line.
+            if (window.innerHeight + window.scrollY >= document.documentElement.scrollHeight - 2) {
+                current = ids[ids.length - 1];
+            }
+            setActiveNav("#" + current);
+        };
+        onScroll();
+        window.addEventListener("scroll", onScroll, { passive: true });
+        window.addEventListener("resize", onScroll);
+        return () => {
+            window.removeEventListener("scroll", onScroll);
+            window.removeEventListener("resize", onScroll);
+        };
+    }, []);
+
     return (
         <header className="header">
             <nav className="nav container">

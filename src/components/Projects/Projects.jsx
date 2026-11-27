@@ -17,7 +17,7 @@ import timewise2 from "../../assets/projects/timewise-2.jpg";
 import dinendash1 from "../../assets/projects/dinendash-1.jpg";
 import dinendash2 from "../../assets/projects/dinendash-2.jpg";
 import dinendash3 from "../../assets/projects/dinendash-3.jpg";
-import { FaReact, FaJava, FaJs, FaPython, FaCss3Alt, FaGithub, FaExternalLinkAlt, FaImages, FaChevronLeft, FaChevronRight, FaTimes } from 'react-icons/fa';
+import { FaReact, FaJava, FaJs, FaPython, FaCss3Alt, FaGithub, FaExternalLinkAlt, FaImages, FaChevronLeft, FaChevronRight, FaTimes, FaCalendarAlt, FaBell } from 'react-icons/fa';
 import { SiSpringboot, SiMysql, SiMongodb, SiRabbitmq, SiHtml5, SiDocker, SiKubernetes, SiVite, SiStripe, SiNetlify, SiLeaflet } from 'react-icons/si';
 import { useLanguage } from '../../context/LanguageContext';
 
@@ -25,8 +25,7 @@ const projects = [
     {
         title: "Casa da Ponta Negra",
         descKey: "casaPontaNegraDesc",
-        tags: ["React", "Vite", "Netlify Functions", "Stripe", "Leaflet"],
-        source: "https://github.com/jsousa11/Casa_da_Ponta_Negra_Website",
+        tags: ["React", "Vite", "Netlify Functions", "Netlify Blobs", "Stripe", "iCal", "Web Push", "Leaflet"],
         live: "https://casadapontanegra.com",
         images: [casa1, casa2, casa3, casa4]
     },
@@ -78,6 +77,9 @@ const techIcons = {
     Stripe: <SiStripe />,
     Netlify: <SiNetlify />,
     "Netlify Functions": <SiNetlify />,
+    "Netlify Blobs": <SiNetlify />,
+    iCal: <FaCalendarAlt />,
+    "Web Push": <FaBell />,
     Leaflet: <SiLeaflet />
 };
 

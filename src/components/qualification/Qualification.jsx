@@ -46,7 +46,8 @@ const Qualification = () => {
                         {t.qualification.experienceTab}
                     </h3>
                     <div className="qual__list">
-                        <QualItem title={t.qualification.exp1Title} delay={100} sub={t.qualification.exp1Company} desc={t.qualification.exp1Desc} date={t.qualification.exp1Date} />
+                        <QualItem title={t.qualification.exp0Title} delay={100} sub={t.qualification.exp0Company} desc={t.qualification.exp0Desc} date={t.qualification.exp0Date} />
+                        <QualItem title={t.qualification.exp1Title} delay={150} sub={t.qualification.exp1Company} desc={t.qualification.exp1Desc} date={t.qualification.exp1Date} />
                         <QualItem title={t.qualification.exp2Title} delay={200} sub={t.qualification.exp2Company} desc={t.qualification.exp2Desc} date={t.qualification.exp2Date} />
                         <QualItem title={t.qualification.exp3Title} delay={300} sub={t.qualification.exp3Company} desc={t.qualification.exp3Desc} date={t.qualification.exp3Date} last />
                     </div>

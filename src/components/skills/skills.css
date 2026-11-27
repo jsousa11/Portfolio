@@ -7,19 +7,18 @@
 
 .skills__container {
     margin-top: 2rem;
-    display: flex;
-    justify-content: center;
-    flex-wrap: wrap;
-    gap: 3rem;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 1.5rem;
     text-align: center;
 }
 
 .skills__content {
     background-color: var(--container-color);
     border: 1px solid rgba(0, 0, 0, 0.1);
-    padding: 2rem 4rem;
+    padding: 1.75rem 1.5rem;
     border-radius: 1.25rem;
-    width: 350px;
+    min-width: 0;
     text-align: center;
 }
 
@@ -55,27 +54,6 @@
 }
 
 /*========== BREAKPOINTS ==========*/
-/* For large devices */
-@media screen and (min-width: 992px) {
-    .skills__container {
-        flex-direction: row;
-        flex-wrap: nowrap;
-    }
-}
-  
-/* For medium devices */
-@media screen and (max-width: 576px) {
-    .skills__container {
-        flex-direction: column;
-        align-items: center;
-    }
-
-    .skills__content {
-        padding: 1.5rem;
-        width: 100%; /* Ajuste a largura para caber na tela */
-    }
-}
-  
 /* For small devices */
 @media screen and (max-width: 350px) {
     .skills__box {
