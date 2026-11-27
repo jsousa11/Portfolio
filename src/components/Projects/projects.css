@@ -360,7 +360,8 @@
 }
 
 /*==================== BREAKPOINTS ====================*/
-@media screen and (max-width: 768px) {
+/* Two cards side by side on tablets, one per row on phones */
+@media screen and (max-width: 640px) {
     .projects__container {
         grid-template-columns: 1fr;
         padding: 0;

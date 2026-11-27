@@ -1,8 +1,12 @@
+/* One column at every size: there is no photo beside the boxes */
 .about__container {
     display: grid;
-    grid-template-columns: repeat(2, 1fr);
+    grid-template-columns: 1fr;
     align-items: start;
-    column-gap: 4rem;
+}
+
+.about__data {
+    text-align: center;
 }
 
 .about__info {

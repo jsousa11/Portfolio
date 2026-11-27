@@ -5,21 +5,36 @@
     width: 100%;
 }
 
+/* Cards wrap onto as many rows as needed; a short last row stays centred */
 .skills__container {
     margin-top: 2rem;
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
     gap: 1.5rem;
     text-align: center;
 }
 
 .skills__content {
+    flex: 1 1 200px;
+    max-width: 240px;
     background-color: var(--container-color);
     border: 1px solid rgba(0, 0, 0, 0.1);
     padding: 1.75rem 1.5rem;
     border-radius: 1.25rem;
     min-width: 0;
     text-align: center;
+}
+
+@media screen and (max-width: 576px) {
+    .skills__container {
+        gap: 1rem;
+    }
+
+    .skills__content {
+        flex-basis: 140px;
+        padding: 1.25rem 1rem;
+    }
 }
 
 .skills__title {
