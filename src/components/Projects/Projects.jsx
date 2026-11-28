@@ -17,9 +17,6 @@ import avenida1 from "../../assets/projects/avenida-1.jpg";
 import avenida2 from "../../assets/projects/avenida-2.jpg";
 import avenida3 from "../../assets/projects/avenida-3.jpg";
 import avenida4 from "../../assets/projects/avenida-4.jpg";
-import easyfarming1 from "../../assets/projects/easyfarming-1.png";
-import easyfarming2 from "../../assets/projects/easyfarming-2.jpg";
-import easyfarming4 from "../../assets/projects/easyfarming-4.jpg";
 import timewise1 from "../../assets/projects/timewise-1.png";
 import dinendash1 from "../../assets/projects/dinendash-1.jpg";
 import dinendash2 from "../../assets/projects/dinendash-2.jpg";
@@ -57,14 +54,6 @@ const projects = [
         source: "https://github.com/jsousa11/residencias-avenida",
         live: "https://residencias-avenida.netlify.app",
         images: [avenida1, avenida2, avenida3, avenida4]
-    },
-    {
-        title: "Easy Farming",
-        descKey: "easyFarmingDesc",
-        tags: ["CSS", "HTML", "MySQL", "Java", "Spring Boot", "RabbitMQ"],
-        source: "https://github.com/jsousa11/IES_Project",
-        // The dashboard first: it shows more of the app than the landing page
-        images: [easyfarming2, easyfarming1, easyfarming4]
     },
     {
         title: "TimeWise",
