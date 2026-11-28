@@ -8,6 +8,11 @@ import casaAdmin1 from "../../assets/projects/casa-admin-1.jpg";
 import casaAdmin2 from "../../assets/projects/casa-admin-2.jpg";
 import casaAdmin3 from "../../assets/projects/casa-admin-3.jpg";
 import casaAdmin4 from "../../assets/projects/casa-admin-4.jpg";
+import singapore1 from "../../assets/projects/singapore-1.jpg";
+import singapore2 from "../../assets/projects/singapore-2.jpg";
+import singapore3 from "../../assets/projects/singapore-3.jpg";
+import singapore4 from "../../assets/projects/singapore-4.jpg";
+import singapore5 from "../../assets/projects/singapore-5.jpg";
 import avenida1 from "../../assets/projects/avenida-1.jpg";
 import avenida2 from "../../assets/projects/avenida-2.jpg";
 import avenida3 from "../../assets/projects/avenida-3.jpg";
@@ -19,7 +24,7 @@ import timewise1 from "../../assets/projects/timewise-1.png";
 import dinendash1 from "../../assets/projects/dinendash-1.jpg";
 import dinendash2 from "../../assets/projects/dinendash-2.jpg";
 import { FaReact, FaJava, FaJs, FaPython, FaCss3Alt, FaGithub, FaExternalLinkAlt, FaImages, FaChevronLeft, FaChevronRight, FaTimes, FaCalendarAlt, FaBell, FaMobileAlt } from 'react-icons/fa';
-import { SiSpringboot, SiMysql, SiMongodb, SiRabbitmq, SiHtml5, SiDocker, SiKubernetes, SiVite, SiStripe, SiNetlify, SiLeaflet } from 'react-icons/si';
+import { SiSpringboot, SiMysql, SiMongodb, SiRabbitmq, SiHtml5, SiDocker, SiKubernetes, SiVite, SiStripe, SiNetlify, SiLeaflet, SiApachekafka, SiApachespark, SiApacheairflow, SiPostgresql, SiApachesuperset, SiGooglegemini } from 'react-icons/si';
 import { useLanguage } from '../../context/LanguageContext';
 
 const projects = [
@@ -37,6 +42,13 @@ const projects = [
         descKey: "casaAdminDesc",
         tags: ["React", "PWA", "Web Push", "Netlify Functions", "Netlify Blobs"],
         images: [casaAdmin1, casaAdmin2, casaAdmin3, casaAdmin4]
+    },
+    {
+        title: "Singapore City Live Monitor",
+        descKey: "singaporeDesc",
+        tags: ["Python", "Kafka", "Spark", "Airflow", "PostgreSQL", "Superset", "Gemini"],
+        source: "https://github.com/jsousa11/singapore-city-live-monitor",
+        images: [singapore1, singapore2, singapore3, singapore4, singapore5]
     },
     {
         title: "Residências Avenida",
@@ -91,6 +103,12 @@ const techIcons = {
     iCal: <FaCalendarAlt />,
     "Web Push": <FaBell />,
     PWA: <FaMobileAlt />,
+    Kafka: <SiApachekafka />,
+    Spark: <SiApachespark />,
+    Airflow: <SiApacheairflow />,
+    PostgreSQL: <SiPostgresql />,
+    Superset: <SiApachesuperset />,
+    Gemini: <SiGooglegemini />,
     Leaflet: <SiLeaflet />
 };
 

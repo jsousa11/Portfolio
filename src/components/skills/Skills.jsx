@@ -4,7 +4,7 @@ import { FaJava, FaPython, FaJs, FaReact, FaNodeJs, FaDocker, FaGitAlt } from 'r
 import {
     SiTypescript, SiTailwindcss, SiMysql, SiMongodb, SiCplusplus, SiSpringboot, SiKubernetes, SiD3Dotjs,
     SiSelenium, SiCucumber, SiVite, SiNetlify, SiFastapi, SiPostgresql, SiMariadb, SiMlflow, SiJunit5,
-    SiPandas, SiNumpy, SiScikitlearn, SiPytorch, SiStreamlit, SiRabbitmq
+    SiPandas, SiNumpy, SiScikitlearn, SiPytorch, SiStreamlit, SiRabbitmq, SiApachespark, SiApachekafka, SiApacheairflow
 } from 'react-icons/si';
 import { useLanguage } from '../../context/LanguageContext';
 
@@ -15,6 +15,7 @@ const groups = [
     { key: "frontend", items: [[FaReact, "React"], [SiVite, "Vite"], [SiTailwindcss, "Tailwind CSS"], [SiD3Dotjs, "D3.js"], [SiStreamlit, "Streamlit"]] },
     { key: "databases", items: [[SiPostgresql, "PostgreSQL"], [SiMysql, "MySQL"], [SiMariadb, "MariaDB"], [SiMongodb, "MongoDB"]] },
     { key: "devops", items: [[FaDocker, "Docker"], [SiKubernetes, "Kubernetes"], [FaGitAlt, "Git"], [SiMlflow, "MLflow"], [SiNetlify, "Netlify"]] },
+    { key: "dataeng", items: [[SiApachespark, "Apache Spark"], [SiApachekafka, "Apache Kafka"], [SiApacheairflow, "Apache Airflow"]] },
     { key: "dataml", items: [[SiPandas, "pandas"], [SiNumpy, "NumPy"], [SiScikitlearn, "scikit-learn"], [SiPytorch, "PyTorch"]] },
     { key: "testing", items: [[SiJunit5, "JUnit"], [SiSelenium, "Selenium"], [SiCucumber, "Cucumber"]] },
 ];
